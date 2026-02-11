@@ -1,0 +1,52 @@
+!DOCTYPE html>
+<html>
+<head>
+<title>My Valentine 💘</title>
+<style>
+  body{
+    text-align:center;
+    font-family: Arial;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    margin-top:100px;
+  }
+  h1{
+    color:#fff;
+    font-size:40px;
+  }
+  button{
+    padding:15px 30px;
+    font-size:20px;
+    margin:20px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+  }
+  #yes{
+    background:#ff4d6d;
+    color:white;
+  }
+  #no{
+    background:#fff;
+    color:#ff4d6d;
+  }
+  #yes:hover{ transform:scale(1.2);}
+  #no:hover{ transform:scale(0.8);}
+</style>
+</head>
+
+<body>
+
+<h1>Will you be my Valentine? ❤️</h1>
+
+<button id="yes" onclick="yesMsg()">Yes 💖</button>
+<button id="no" onclick="noMsg()">No 💔</button>
+
+<script>
+function yesMsg(){
+  document.body.innerHTML = "<h1>Yayyyy 😍 I knew you'd say YES! Love you forever ❤️</h1>";
+}
+function noMsg(){
+  document.body.innerHTML = "<h1>Oops 😢 Try again… Correct answer is YES 😜💘</h1>";
+}
+</script>
